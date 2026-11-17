@@ -1,10 +1,106 @@
 <!DOCTYPE HTML>
 <html lang="en">
    <head>
-       <title>Page title shown in window title</title>
+       <title>Domert burgers
+       </title>
        <meta charset="utf-8"/>
    </head>
    <body>
+        <header>
+            <h1>Domert burgers, dom bästa burgarna i stan!</h1>
+        </header>
+        <main>
+            <section>
+            <h2> Meny </h2>
+            <p>Vad är du sugen på idag?</p>
+            <div style="display: inline-block">
+            <h3>
+                Tryffelitryff
+            </h3>
+            <img src="/img/Burgare1.png" style="width: 350px">
+            <ul>
+                <li>Tryffelmajo</li>
+                <li>Sallad</li>
+                <li>Picklad rödlök</li>
+                <li>Cheddarost</li>
+                <li>Bacon</li>
+                <li>Ostkräm</li>
+                <li>Innehåller gluten, ägg och laktos, ej vegetarisk</li>
+            </ul>
+            </div style="display: inline-block">
+            <div style="display: inline-block">
+            <h3>
+                Jappaleno
+            </h3>
+            <img src="/img/Burgare2.png" style="width: 350px">
+            <ul>
+                <li>Mayo</li>
+                <li>Ketchup</li>
+                <li>Senap</li>
+                <li>Cheddarost</li>
+                <li>Stekt silverlök</li>
+                <li>Stekt jalapeno</li>
+                <li>Innehåller gluten, ägg och laktos, ej vegetarisk</li>
+            </ul>
+            </div style="display: inline-block">
+            <div style="display: inline-block">
+            <h3>
+                Hallouuumi
+            </h3>
+            <img src="/img/Burgare3.png" style="width: 350px">
+            <ul>
+                <li>Halloumi</li>
+                <li>Tryffelmajo</li>
+                <li>Sallad</li>
+                <li>Picklad rödlök</li>
+                <li>Innehåller gluten och laktos, men är vegetarisk</li>
+                <li></li>
+                <li></li>
+            </ul>
+            </div style="display: inline-block">
+            </section>
+            <section>
+            <h2>Kunduppgifter</h2> 
+            <h3>Vem är du och hur kan vi nå dig?</h3>
+            <form>
+            <p>
+                <label for="fullname">Fullständigt namn</label><br>
+                <input type="text" id="fullname" name="fn" required="required" placeholder="För- och efternamn">
+            </p>
+            <p>
+                <label for="email">E-post</label><br>
+                <input type="email" id="email" name="em" required="required" placeholder="E-postadress">
+            </p>
+            <p>
+                <label for="street">Adress</label><br>
+                <input type="text" id="street" name="sn" required="required" placeholder="Gatunummer">
+            </p>
+            <p>
+                <input type="number" id="street" name="sn" required="required" placeholder="Husnummer">
+            </p>
+            <p>
+                <label for="pay">Betalningsmetod</label><br>
+                <select id="pay" name="p" required="required">
+                    <option>Kredit- eller kontokort</option>
+                    <option>Klarna</option>
+                    <option>Swish</option>
+                </select>
 
+            </p> 
+            <p>
+                <label for="gender">Kön</label><br>
+                <label for="gender">Kvinna</label><input type="radio" id="gender" name="g" value="kvinna">
+                <label for="gender">Man</label><input type="radio"id="gender" name="g" value="man">
+                <label for="gender">Annat</label><input type="radio" id="gender" name="g" value="annat">
+                <label for="gender">Vill inte ange</label><input type="radio" id="gender" name="g" value="nej">
+            </p>
+            </form>
+            <input type="submit" value="Send">
+            </section>
+        </main>
+        <hr>
+        <footer>
+
+        </footer>
    </body>
 </html>
