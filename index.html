@@ -4,16 +4,20 @@
        <title>Domert burgers
        </title>
        <meta charset="utf-8"/>
+       <!--<link rel="stylesheet" type="text/css" href="/public/css/reset.css">-->
+       <link rel="stylesheet" type="text/css" href="/public/css/style.css">
    </head>
    <body>
         <header>
+            <img src="/img/Restaurang.png" id="header">
             <h1>Domert burgers, dom bästa burgarna i stan!</h1>
         </header>
         <main>
-            <section>
+            <section id="menu">
             <h2> Meny </h2>
             <p>Vad är du sugen på idag?</p>
-            <div style="display: inline-block">
+            <div class="wrapper">
+            <div class="Box a">
             <h3>
                 Tryffelitryff
             </h3>
@@ -25,10 +29,10 @@
                 <li>Cheddarost</li>
                 <li>Bacon</li>
                 <li>Ostkräm</li>
-                <li>Innehåller gluten, ägg och laktos, ej vegetarisk</li>
+                <li>Innehåller <span class="allergenes">gluten</span>, <span class="allergenes"> ägg </span>och <span class="allergenes">laktos</span>, <span class="allergenes">ej vegetarisk</span></li>
             </ul>
-            </div style="display: inline-block">
-            <div style="display: inline-block">
+            </div>
+            <div class="Box b">
             <h3>
                 Jappaleno
             </h3>
@@ -40,10 +44,10 @@
                 <li>Cheddarost</li>
                 <li>Stekt silverlök</li>
                 <li>Stekt jalapeno</li>
-                <li>Innehåller gluten, ägg och laktos, ej vegetarisk</li>
+                <li>Innehåller <span class="allergenes">gluten</span>, <span class="allergenes"> ägg </span>och <span class="allergenes">laktos</span>, <span class="allergenes">ej vegetarisk</span></li>
             </ul>
-            </div style="display: inline-block">
-            <div style="display: inline-block">
+            </div>
+            <div class="Box c">
             <h3>
                 Hallouuumi
             </h3>
@@ -53,13 +57,14 @@
                 <li>Tryffelmajo</li>
                 <li>Sallad</li>
                 <li>Picklad rödlök</li>
-                <li>Innehåller gluten och laktos, men är vegetarisk</li>
+                <li>Innehåller <span class="allergenes">gluten</span> och <span class="allergenes">laktos</span>, men <span class="allergenes">är vegetarisk</span></li>
                 <li></li>
                 <li></li>
             </ul>
-            </div style="display: inline-block">
+            </div>
+            </div>
             </section>
-            <section>
+            <section id="customer">
             <h2>Kunduppgifter</h2> 
             <h3>Vem är du och hur kan vi nå dig?</h3>
             <form>
@@ -95,7 +100,10 @@
                 <label for="gender">Vill inte ange</label><input type="radio" id="gender" name="g" value="nej">
             </p>
             </form>
-            <input type="submit" value="Send">
+            <button type="submit">
+            <!--<img src="/img/Submit.png">-->
+            Send Info
+            </button>
             </section>
         </main>
         <hr>

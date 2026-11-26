@@ -1,64 +1,58 @@
 @import url('https://fonts.googleapis.com/css2?family=Agbalumo&family=Cormorant:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Bowlby+One+SC&family=Noto+Sans+Symbols+2&display=swap');
+
 body {
-    font-size: 12pt;
+    font-size: 14pt; font-family: "Bowlby One SC", sans-serif; font-weight: 100; font-style: normal;
+    --text-color: red;
+}
+header {
+    margin: 2em 4em;
+    height: 16em;
+    overflow: hidden;
 }
 
-p {
-    color: red;
+p,ul {
+    font-family:"Noto Sans Symbols 2", sans-serif;
+    color: var(--text-color);
 }
 
 h1 {
-    font-family: 'Agbalumo';
-    font-size: 36pt;
-}
-main, header, footer, nav ul {
-    max-width: 40rem;
-    margin: 0 auto 0 auto;
-}
-main {
-    background-color: bisque;
+    font-size: 36pt; font-family: "Bowlby One SC", sans-serif; font-weight: 400; font-style: normal;
+    position:absolute;
+    margin-top: -16em;
+    
 }
 
-/* nav ul li {
-    display: inline-block;
-    background-color: grey;
-    padding: 1em;
-    margin: 1em;
-} */
-
-header {
-    background-image: url("../img/polacks.jpg");
-    background-size: cover;
-    overflow: hidden;
-    width: 100%;
-    height: 200px;
-    opacity: 0.5;
+section {
+    margin: 2em 4em;
+    border: 5px dashed var(--text-color);
+    padding: 4em;
 }
-
-header h1 {
-    width:40rem;
-    margin: 0 auto;
-    text-align: center;
+div {
+    margin: 2em 2em;
 }
-
-nav ul {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, 9.25em);
-    gap: 1em;
-    padding: 0;
-}
-
-nav li {
-    display: block;
-    background-color: grey;
-    padding: 1em;
-}
-
-.Very-good {
-    color: green;
-}
-
-.Master {
-    color: green;
+.allergenes {
     font-weight: bold;
 }
+#menu{
+    background-color: black;
+    color: white;
+}
+#header{
+    opacity: 0.5;
+    width:100%;
+    height: auto;
+
+}
+button:hover {
+    background-color: green;
+    cursor:pointer;
+}
+button{
+    margin: 4em 0em;
+}
+.wrapper {
+     display: grid;
+     grid-template-columns: 33% 33% 33%;
+ }
