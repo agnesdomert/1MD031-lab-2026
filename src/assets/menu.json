@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Tryffelitryff",
+        "img": "/img/Burgare1.png",
+        "gluten": true,
+        "egg": true,
+        "lactose": true,
+        "vegetarian": false
+    },
+    {
+        "name": "Jappaleno",
+        "img": "/img/Burgare2.png",
+        "gluten": true,
+        "egg": true,
+        "lactose": true,
+        "vegetarian": false
+    },
+    {
+        "name": "Hallouuumi",
+        "img": "/img/Burgare3.png",
+        "gluten": true,
+        "egg": false,
+        "lactose": true,
+        "vegetarian": true
+    }
+]

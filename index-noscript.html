@@ -1,0 +1,114 @@
+<!DOCTYPE HTML>
+<html lang="en">
+   <head>
+       <title>Domert burgers
+       </title>
+       <meta charset="utf-8"/>
+       <!--<link rel="stylesheet" type="text/css" href="/public/css/reset.css">-->
+       <link rel="stylesheet" type="text/css" href="/public/css/style.css">
+   </head>
+   <body>
+        <header>
+            <img src="/img/Restaurang.png" id="header">
+            <h1>Domert burgers, dom bästa burgarna i stan!</h1>
+        </header>
+        <main>
+            <section id="menu">
+            <h2> Meny </h2>
+            <p>Vad är du sugen på idag?</p>
+            <div class="wrapper">
+            <div class="Box a">
+            <h3>
+                Tryffelitryff
+            </h3>
+            <img src="/img/Burgare1.png" style="width: 350px">
+            <ul>
+                <li>Tryffelmajo</li>
+                <li>Sallad</li>
+                <li>Picklad rödlök</li>
+                <li>Cheddarost</li>
+                <li>Bacon</li>
+                <li>Ostkräm</li>
+                <li>Innehåller <span class="allergenes">gluten</span>, <span class="allergenes"> ägg </span>och <span class="allergenes">laktos</span>, <span class="allergenes">ej vegetarisk</span></li>
+            </ul>
+            </div>
+            <div class="Box b">
+            <h3>
+                Jappaleno
+            </h3>
+            <img src="/img/Burgare2.png" style="width: 350px">
+            <ul>
+                <li>Mayo</li>
+                <li>Ketchup</li>
+                <li>Senap</li>
+                <li>Cheddarost</li>
+                <li>Stekt silverlök</li>
+                <li>Stekt jalapeno</li>
+                <li>Innehåller <span class="allergenes">gluten</span>, <span class="allergenes"> ägg </span>och <span class="allergenes">laktos</span>, <span class="allergenes">ej vegetarisk</span></li>
+            </ul>
+            </div>
+            <div class="Box c">
+            <h3>
+                Hallouuumi
+            </h3>
+            <img src="/img/Burgare3.png" style="width: 350px">
+            <ul>
+                <li>Halloumi</li>
+                <li>Tryffelmajo</li>
+                <li>Sallad</li>
+                <li>Picklad rödlök</li>
+                <li>Innehåller <span class="allergenes">gluten</span> och <span class="allergenes">laktos</span>, men <span class="allergenes">är vegetarisk</span></li>
+                <li></li>
+                <li></li>
+            </ul>
+            </div>
+            </div>
+            </section>
+            <section id="customer">
+            <h2>Kunduppgifter</h2> 
+            <h3>Vem är du och hur kan vi nå dig?</h3>
+            <form>
+            <p>
+                <label for="fullname">Fullständigt namn</label><br>
+                <input type="text" id="fullname" name="fn" required="required" placeholder="För- och efternamn">
+            </p>
+            <p>
+                <label for="email">E-post</label><br>
+                <input type="email" id="email" name="em" required="required" placeholder="E-postadress">
+            </p>
+            <p>
+                <label for="street">Adress</label><br>
+                <input type="text" id="street" name="sn" required="required" placeholder="Gatunummer">
+            </p>
+            <p>
+                <input type="number" id="street" name="sn" required="required" placeholder="Husnummer">
+            </p>
+            <p>
+                <label for="pay">Betalningsmetod</label><br>
+                <select id="pay" name="p" required="required">
+                    <option>Kredit- eller kontokort</option>
+                    <option>Klarna</option>
+                    <option>Swish</option>
+                </select>
+
+            </p> 
+            <p>
+                <label for="gender">Kön</label><br>
+                <label for="gender">Kvinna</label><input type="radio" id="gender" name="g" value="kvinna">
+                <label for="gender">Man</label><input type="radio"id="gender" name="g" value="man">
+                <label for="gender">Annat</label><input type="radio" id="gender" name="g" value="annat">
+                <label for="gender">Vill inte ange</label><input type="radio" id="gender" name="g" value="nej">
+            </p>
+            </form>
+            <button type="submit">
+            <!--<img src="/img/Submit.png">-->
+            Send Info
+            </button>
+            </section>
+        </main>
+        <hr>
+        <footer>
+
+        </footer>
+   </body>
+</html>
